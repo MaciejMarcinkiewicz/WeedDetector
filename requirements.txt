@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+requests
+pillow
+numpy
+onnx
+onnxruntime
+ultralytics

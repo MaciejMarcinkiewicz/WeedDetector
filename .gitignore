@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.pyre/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+.pyenv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ultralytics / YOLO runs
+runs/
+weights/
+data/
+
+# Model exports and large binaries
+*.pt
+*.pth
+*.ckpt
+
+# Dataset caches
+data/datasets/**/cache/
+
+# Environment files
+*.env
+.env.*
+
+# Docker
+docker-compose.override.yml
+
+# Other
+*.pem
