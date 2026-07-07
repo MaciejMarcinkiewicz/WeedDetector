@@ -21,13 +21,6 @@ pip install -r requirements.txt
 
 This includes the multipart dependency required by FastAPI for file uploads, plus `onnx` and `onnxruntime` for Ultralytics ONNX export and ONNX model inference.
 
-If you prefer Conda, use your existing `yolo` environment and install requirements there:
-
-```bash
-conda activate yolo
-pip install -r requirements.txt
-```
-
 ## Export a model to ONNX
 
 Use the export script to convert a trained `.pt` model into ONNX:
